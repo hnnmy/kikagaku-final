@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>テイク帳 ― 音で探す素材箱</title>
+  <meta name="description" content="短いWAVの音を解析し、200種類の音からタグの候補を表示します。">
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/app.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+<svg hidden aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.2"/><path d="M9 9a3 3 0 1 1 4.5 2.6Q12 12.4 12 14m0 3h.01"/></symbol>
+ <symbol id="add" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 15v4a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-4"/></symbol>
+ <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12m0-12L6 18"/></symbol>
+ <symbol id="arr" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+ <symbol id="shield" viewBox="0 0 24 24"><path d="M12 2 4 5v6q0 7 8 11 8-4 8-11V5Z"/><path d="m8 11 3 3 5-5"/></symbol>
+ <symbol id="find" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></symbol>
+ <symbol id="play" viewBox="0 0 24 24"><path d="M7 4v16l13-8Z" fill="currentColor"/></symbol>
+ <symbol id="pause" viewBox="0 0 24 24"><path d="M7 5v14M17 5v14" stroke-width="4"/></symbol>
+ <symbol id="bird" viewBox="0 0 44 44"><path d="M5 32c7-3 11-11 16-19a8 8 0 0 1 15 4l5 3-6 1c-1 10-8 15-16 15H6l5-5m1 0c6 0 11-3 14-9m-5 14-2 4m8-6-2 5"/><circle cx="30.8" cy="15.4" r="1.4" fill="currentColor" stroke="none"/><path d="m13 8 2 4m-8 1 4 2"/></symbol>
+ <symbol id="beat" viewBox="0 0 44 44"><ellipse cx="22" cy="19" rx="16" ry="5"/><path d="M6 19v13a16 5 0 0 0 32 0V19M8 22l6 13 8-11 8 11 6-13M4 5l13 13M39 4 26 17"/><circle cx="17" cy="18" r="1.6" fill="currentColor"/><circle cx="26" cy="17" r="1.6" fill="currentColor"/></symbol>
+ <symbol id="bell" viewBox="0 0 44 44"><path d="M7 31c8-7 0-22 15-22s7 15 15 22zM19 9a3 3 0 0 1 6 0m-8 26q5 9 10 0M4 18q0-7 5-10m31 10q0-7-5-10"/></symbol>
+</svg>
+<header class="top"><div class="wrap"><div class="brand"><img src="/mark.svg" width="41" height="41" alt=""><span>テイク帳</span><small>音で探す素材箱</small></div>
+ <button class="link" id="how"><svg class="icon"><use href="#help"/></svg>使い方</button></div></header>
+<main class="wrap">
+  <section id="zone" aria-labelledby="title">
+    <div class="copy">
+      <h1 id="title">音から、タグを見つける。</h1>
+      <p class="intro">短い録音を読み込むと、AIが200種類の音から<br class="desk">タグの候補を提案します。</p>
+      <div class="actions">
+        <button id="choose" class="primary"><svg class="icon"><use href="#add"/></svg>WAVを選ぶ</button>
+        <span class="limit">10秒以内・5 MiBまで</span>
+      </div>
+      <input type="file" id="file" accept=".wav,audio/wav,audio/x-wav" hidden>
+    </div>
+    <div id="art" aria-hidden="true"><canvas id="cover"></canvas><div class="drop-hint">ここにWAVをドロップ</div></div>
+    <div id="dropNotice" hidden>WAVを1つドロップ</div>
+  </section>
+  <p class="privacy"><svg class="icon"><use href="#shield"/></svg><span>音声は解析のためにサーバーに送りますが、保存しません。個人情報を含む音声や、利用許可のない音声は送らないでください。</span></p>
+  <section id="examples" aria-label="合成音サンプル">
+    <div class="sample-head"><h2>サンプルで試す</h2><span>すべて合成音・各3秒</span></div>
+    <div class="samples">
+      <button data-sound="bird"><span class="tile"><svg><use href="#bird"/></svg></span><span>鳥のさえずり</span><svg class="icon arrow"><use href="#arr"/></svg></button>
+      <button data-sound="beat"><span class="tile"><svg><use href="#beat"/></svg></span><span>ドラムビート</span><svg class="icon arrow"><use href="#arr"/></svg></button>
+      <button data-sound="bell"><span class="tile"><svg><use href="#bell"/></svg></span><span>チャイム</span><svg class="icon arrow"><use href="#arr"/></svg></button>
+    </div>
+  </section>
+  <div id="notice" role="status" aria-live="polite" aria-atomic="true" hidden></div>
+  <section id="library" hidden aria-labelledby="library-title">
+    <div class="lib-head">
+      <h2 id="library-title">このタブのテイク <span id="count"></span></h2>
+      <label class="search"><svg class="icon"><use href="#find"/></svg>
+        <input id="query" type="search" maxlength="60" autocomplete="off" aria-label="タグまたはファイル名で検索" placeholder="タグやファイル名で検索">
+      </label>
+      <button id="clear" class="link">すべて消去</button>
+    </div>
+    <div class="workbench">
+      <section class="takes" aria-label="このタブの音声一覧"><div id="list"></div>
+        <p id="empty" hidden>一致するテイクがありません。別の言葉をお試しください。</p>
+      </section>
+      <section id="detail" aria-labelledby="current">
+        <div class="detail-head"><h3 id="current" tabindex="-1"></h3><button id="remove" class="link" aria-label="選択中のテイクを消去"><svg class="icon"><use href="#close"/></svg>消去</button></div>
+        <div class="player">
+          <button id="toggle" aria-label="再生"><svg class="icon"><use href="#play"/></svg></button>
+          <canvas id="wave" aria-hidden="true"></canvas>
+          <span id="clock"></span>
+        </div>
+        <div class="labels"><strong>タグ候補</strong><span>スコア</span></div>
+        <p id="weak" hidden>検索の基準を満たすタグがないため、参考として上位5件を表示しています。</p>
+        <ol id="ranking"></ol>
+        <p class="footnote">スコアは音の一致度を比べる目安です。正解する確率を表すものではありません。</p>
+      </section>
+    </div>
+    <p class="footnote">このタブで最大8件まで比較できます。ページを再読み込みするか、タブを閉じるとすべて消えます。</p>
+  </section>
+</main>
+<footer class="wrap"><span>テイク帳</span><button class="link" id="about">モデルとデータについて</button></footer>
+<dialog id="guide" aria-labelledby="guide-title">
+  <div class="modal-title"><h2 id="guide-title">使い方</h2><button class="link" aria-label="閉じる" id="dismiss"><svg class="icon"><use href="#close"/></svg></button></div>
+  <div id="helptext">
+    <h3>1　音を選ぶ</h3><p>WAVを1つ選ぶか、合成音のカードを押します。その都度、音声をサーバーで解析します。</p>
+    <p>長さが0.1〜10秒で、5 MiB以下のWAVを選んでください。モノラルとステレオのどちらでも、PCM（8・16・24・32ビット）と32ビット浮動小数点の形式に対応しています。変換する場合は44.1 kHz・16ビットPCMをお試しください。</p>
+    <h3>2　聴いて確かめる</h3><p>再生ボタンで音を聴きながら、上位5件のタグを確認できます。緑の点は、タグのスコアが検証データで決めた基準以上であることを示します。誤判定や見落としもあります。</p>
+    <h3>3　音を探す</h3><p>「鳥」や「drum」などで検索すると、そのタグのスコアが基準以上のテイクがスコア順に並びます。上位5件に出ていないタグでも検索できます。ファイル名が一致するテイクも表示します。</p>
+    <h3>音声の扱い</h3><p>ファイル名と付加情報を取り除いて音声を送ります。サーバーは音声や解析結果をファイルやデータベースに保存しません。このタブに残った音声と結果は「消去」で削除できます。利用する権利のある音声だけを選んでください。</p>
+  </div>
+  <div id="modeltext" hidden>
+    <h3>200種類の環境音を推定</h3><p>音声をモノラルに変換し、学習済みのCED-Baseで特徴を取り出します。CEDの重みは固定し、FSD50Kの200種類のタグを同時に判定する分類器を新たに学習しました。</p>
+    <h3>学習と評価</h3><p>CC0とCC BY 3.0の録音を学習に31,559件、検証に3,405件、評価に8,398件使いました。評価データのmAPは0.667、micro-F1は0.677です。評価用の録音は以前の実験でも使っています。検索結果は録音環境によって変わります。</p>
+    <h3>出典</h3><p><a href="https://zenodo.org/records/4060432" target="_blank" rel="noopener noreferrer">FSD50K</a>（Fonsecaほか）・<a href="https://huggingface.co/mispeech/ced-base" target="_blank" rel="noopener noreferrer">CED-Base</a>（Apache-2.0）。画面の3つのサンプルはプログラムで合成しました。</p>
+  </div>
+</dialog>
+</body></html>

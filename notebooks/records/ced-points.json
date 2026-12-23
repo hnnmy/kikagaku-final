@@ -1,0 +1,37 @@
+{
+  "validation_clips": 3405,
+  "labels": 200,
+  "distinct_scores": 654750,
+  "points": [
+    {
+      "threshold": 0.125,
+      "tp": 8602,
+      "fp": 4275,
+      "fn": 2152
+    },
+    {
+      "threshold": 0.2,
+      "tp": 8168,
+      "fp": 2820,
+      "fn": 2586
+    },
+    {
+      "threshold": 0.24671133583068383,
+      "tp": 7953,
+      "fp": 2290,
+      "fn": 2801
+    },
+    {
+      "threshold": 0.3,
+      "tp": 7679,
+      "fp": 1882,
+      "fn": 3075
+    },
+    {
+      "threshold": 0.5,
+      "tp": 6759,
+      "fp": 945,
+      "fn": 3995
+    }
+  ]
+}

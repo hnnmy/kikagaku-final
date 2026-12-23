@@ -1,0 +1,11 @@
+{
+  "features": "mono32-f16-ced9-10s-v1",
+  "head_sha256": "83aed3d9848f52b6ab9af653cde45096ab01f13ea8becde62c88590238a7400e",
+  "encoder_sha256": "314935693ed1dcef07576ca0c41277c51c642f3847bc5eb03918c5277eb79af9",
+  "labels_sha256": "78cf65a5c8e3891b5d5c2cfb400bdbd37ebf2c121e206aa012e80014d11ba2ce",
+  "threshold": 0.24671133583068383,
+  "seed": 137,
+  "selection": "maximum validation mAP, first epoch on ties",
+  "threshold_selection": "maximum validation micro-F1, highest threshold on ties",
+  "best_epoch": 5
+}

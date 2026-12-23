@@ -1,0 +1,59 @@
+{
+  "python": "3.13.5",
+  "platform": "Windows",
+  "versions": {
+    "torch": "2.9.1+cu128",
+    "torchaudio": "2.9.1+cu128",
+    "safetensors": "0.8.0",
+    "pyarrow": "22.0.0",
+    "scikit-learn": "1.7.2",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "soundfile": "0.13.1"
+  },
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "splits": {
+    "train": {
+      "clips": 31559,
+      "licenses": {
+        "CC0": 12935,
+        "CC BY 3.0": 18624
+      },
+      "labels": 200,
+      "sha256": "449c4c51a24d92274ef7a7d95ff82d3186cebbf77a46bcfe56427d2cdc1048cc"
+    },
+    "val": {
+      "clips": 3405,
+      "licenses": {
+        "CC BY 3.0": 1388,
+        "CC0": 2017
+      },
+      "labels": 200,
+      "sha256": "55e23e668299c526c35bec6de6ff97eaf7c56028484e3716a606a92027be526e"
+    },
+    "eval": {
+      "clips": 8398,
+      "licenses": {
+        "CC BY 3.0": 3484,
+        "CC0": 4914
+      },
+      "labels": 200,
+      "sha256": "a69883fb5085c38eedfbc3a196a26f2003f42ef1718005e32ff37d4e1dc61ecf"
+    }
+  },
+  "source_checksums_sha256": "5021fae6d5b7eae136df9a7587f3d931e042e185bd4bb25a2d632e265a48963b",
+  "dev_eval_byte_duplicates": 0,
+  "encoder_frozen": true,
+  "class_count": 200,
+  "train_seed": 137,
+  "max_epochs": 75,
+  "patience": 12,
+  "batch": 512,
+  "hidden": 1024,
+  "optimization": "AdamW + BCEWithLogits, cosine decay, mixup",
+  "training_only_statistics": true,
+  "classifier_parameters": 2319760,
+  "previous_experiments_used_eval": true,
+  "eval_used_for_this_selection": false
+}

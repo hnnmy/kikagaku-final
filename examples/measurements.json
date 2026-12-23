@@ -1,0 +1,542 @@
+{
+  "head_sha256": "83aed3d9848f52b6ab9af653cde45096ab01f13ea8becde62c88590238a7400e",
+  "encoder_sha256": "314935693ed1dcef07576ca0c41277c51c642f3847bc5eb03918c5277eb79af9",
+  "threshold": 0.24671133583068383,
+  "examples": {
+    "bird.wav": {
+      "seconds": 3.0,
+      "sha256": "52b56126f0f0f204ed6dd0eac1c3caaff4864fd96f391adae5c805273767f058",
+      "listening_targets": [
+        {
+          "rank": 2,
+          "label": "Bird",
+          "ja": "鳥",
+          "score": 0.878019700665199,
+          "match": true
+        }
+      ],
+      "top_five": [
+        {
+          "rank": 1,
+          "label": "Animal",
+          "ja": "動物",
+          "score": 0.9658867716896622,
+          "match": true
+        },
+        {
+          "rank": 2,
+          "label": "Bird",
+          "ja": "鳥",
+          "score": 0.878019700665199,
+          "match": true
+        },
+        {
+          "rank": 3,
+          "label": "Wild_animals",
+          "ja": "野生動物",
+          "score": 0.8676611644375217,
+          "match": true
+        },
+        {
+          "rank": 4,
+          "label": "Bird_vocalization_and_bird_call_and_bird_song",
+          "ja": "鳥の鳴き声",
+          "score": 0.591396384474276,
+          "match": true
+        },
+        {
+          "rank": 5,
+          "label": "Chirp_and_tweet",
+          "ja": "さえずり",
+          "score": 0.2506260984798274,
+          "match": true
+        }
+      ]
+    },
+    "drum.wav": {
+      "seconds": 3.0,
+      "sha256": "c2e7f354bbd1f7a082ed444921b6ce79451caba57b3c6cd5f205042dcb8df5fe",
+      "listening_targets": [
+        {
+          "rank": 5,
+          "label": "Drum",
+          "ja": "太鼓・ドラム",
+          "score": 0.7830617052918578,
+          "match": true
+        }
+      ],
+      "top_five": [
+        {
+          "rank": 1,
+          "label": "Musical_instrument",
+          "ja": "楽器",
+          "score": 0.9954198919931184,
+          "match": true
+        },
+        {
+          "rank": 2,
+          "label": "Music",
+          "ja": "音楽",
+          "score": 0.9948649876653807,
+          "match": true
+        },
+        {
+          "rank": 3,
+          "label": "Percussion",
+          "ja": "打楽器",
+          "score": 0.9927738892299718,
+          "match": true
+        },
+        {
+          "rank": 4,
+          "label": "Drum_kit",
+          "ja": "ドラムセット",
+          "score": 0.9101863772206703,
+          "match": true
+        },
+        {
+          "rank": 5,
+          "label": "Drum",
+          "ja": "太鼓・ドラム",
+          "score": 0.7830617052918578,
+          "match": true
+        }
+      ]
+    },
+    "bell.wav": {
+      "seconds": 3.0,
+      "sha256": "33fb0b2e3bfa27c1b1434f4536b2a96ccb5047f2a4e40703bd8cdc05d2c23efb",
+      "listening_targets": [
+        {
+          "rank": 17,
+          "label": "Bell",
+          "ja": "鐘・ベル",
+          "score": 0.011655366922634004,
+          "match": false
+        }
+      ],
+      "top_five": [
+        {
+          "rank": 1,
+          "label": "Alarm",
+          "ja": "警報・アラーム",
+          "score": 0.7787299661178563,
+          "match": true
+        },
+        {
+          "rank": 2,
+          "label": "Music",
+          "ja": "音楽",
+          "score": 0.6581197865323276,
+          "match": true
+        },
+        {
+          "rank": 3,
+          "label": "Musical_instrument",
+          "ja": "楽器",
+          "score": 0.6529618958206693,
+          "match": true
+        },
+        {
+          "rank": 4,
+          "label": "Mallet_percussion",
+          "ja": "マレットでたたく打楽器",
+          "score": 0.5069691793465714,
+          "match": true
+        },
+        {
+          "rank": 5,
+          "label": "Percussion",
+          "ja": "打楽器",
+          "score": 0.25846526695634986,
+          "match": true
+        }
+      ]
+    },
+    "birdsong.wav": {
+      "seconds": 5.0,
+      "sha256": "3ea0845413cac87cfee8af8084fd040bd8ce4f7fd77093473c1a8c7397897ab8",
+      "listening_targets": [
+        {
+          "rank": 3,
+          "label": "Bird",
+          "ja": "鳥",
+          "score": 0.5815534923234951,
+          "match": true
+        }
+      ],
+      "top_five": [
+        {
+          "rank": 1,
+          "label": "Wild_animals",
+          "ja": "野生動物",
+          "score": 0.9416761226987085,
+          "match": true
+        },
+        {
+          "rank": 2,
+          "label": "Animal",
+          "ja": "動物",
+          "score": 0.8498814642003806,
+          "match": true
+        },
+        {
+          "rank": 3,
+          "label": "Bird",
+          "ja": "鳥",
+          "score": 0.5815534923234951,
+          "match": true
+        },
+        {
+          "rank": 4,
+          "label": "Bird_vocalization_and_bird_call_and_bird_song",
+          "ja": "鳥の鳴き声",
+          "score": 0.1368420155947373,
+          "match": false
+        },
+        {
+          "rank": 5,
+          "label": "Insect",
+          "ja": "昆虫",
+          "score": 0.11693126769763793,
+          "match": false
+        }
+      ]
+    },
+    "dog.wav": {
+      "seconds": 3.7335,
+      "sha256": "2c4ce60747f1823ffc4844c0ddc794921951aeb8106b531d057ad88a77063bae",
+      "listening_targets": [
+        {
+          "rank": 3,
+          "label": "Dog",
+          "ja": "犬",
+          "score": 0.8997992598554557,
+          "match": true
+        },
+        {
+          "rank": 4,
+          "label": "Bark",
+          "ja": "犬のほえ声",
+          "score": 0.8592504891605829,
+          "match": true
+        }
+      ],
+      "top_five": [
+        {
+          "rank": 1,
+          "label": "Animal",
+          "ja": "動物",
+          "score": 0.9679965768719946,
+          "match": true
+        },
+        {
+          "rank": 2,
+          "label": "Domestic_animals_and_pets",
+          "ja": "飼育動物・ペット",
+          "score": 0.9504364667772969,
+          "match": true
+        },
+        {
+          "rank": 3,
+          "label": "Dog",
+          "ja": "犬",
+          "score": 0.8997992598554557,
+          "match": true
+        },
+        {
+          "rank": 4,
+          "label": "Bark",
+          "ja": "犬のほえ声",
+          "score": 0.8592504891605829,
+          "match": true
+        },
+        {
+          "rank": 5,
+          "label": "Music",
+          "ja": "音楽",
+          "score": 0.017852675980495194,
+          "match": false
+        }
+      ]
+    },
+    "typing.wav": {
+      "seconds": 4.0,
+      "sha256": "ef4fdf6c5fed613ecf5ca1c60a2ebd8b5482d2183a74736058af9d08d0441861",
+      "listening_targets": [
+        {
+          "rank": 2,
+          "label": "Typing",
+          "ja": "キーを打つ音",
+          "score": 0.6560726041272247,
+          "match": true
+        },
+        {
+          "rank": 3,
+          "label": "Computer_keyboard",
+          "ja": "パソコンのキーボード",
+          "score": 0.2881858957932942,
+          "match": true
+        }
+      ],
+      "top_five": [
+        {
+          "rank": 1,
+          "label": "Domestic_sounds_and_home_sounds",
+          "ja": "家庭の生活音",
+          "score": 0.7239584523799091,
+          "match": true
+        },
+        {
+          "rank": 2,
+          "label": "Typing",
+          "ja": "キーを打つ音",
+          "score": 0.6560726041272247,
+          "match": true
+        },
+        {
+          "rank": 3,
+          "label": "Computer_keyboard",
+          "ja": "パソコンのキーボード",
+          "score": 0.2881858957932942,
+          "match": true
+        },
+        {
+          "rank": 4,
+          "label": "Vehicle",
+          "ja": "乗り物",
+          "score": 0.039262096352991195,
+          "match": false
+        },
+        {
+          "rank": 5,
+          "label": "Musical_instrument",
+          "ja": "楽器",
+          "score": 0.022647140899132816,
+          "match": false
+        }
+      ]
+    },
+    "glass.wav": {
+      "seconds": 0.6347916666666666,
+      "sha256": "d47f6d73294a1d1ae5fa73dbf72610e95680d1b20d08e90496b863a96010838a",
+      "listening_targets": [
+        {
+          "rank": 11,
+          "label": "Glass",
+          "ja": "ガラスの音",
+          "score": 0.011919429628698162,
+          "match": false
+        },
+        {
+          "rank": 18,
+          "label": "Tap",
+          "ja": "軽くたたく音",
+          "score": 0.004227139341711815,
+          "match": false
+        }
+      ],
+      "top_five": [
+        {
+          "rank": 1,
+          "label": "Dishes_and_pots_and_pans",
+          "ja": "食器・鍋・フライパン",
+          "score": 0.7318398908092031,
+          "match": true
+        },
+        {
+          "rank": 2,
+          "label": "Domestic_sounds_and_home_sounds",
+          "ja": "家庭の生活音",
+          "score": 0.6205452682667608,
+          "match": true
+        },
+        {
+          "rank": 3,
+          "label": "Bell",
+          "ja": "鐘・ベル",
+          "score": 0.12294303966802317,
+          "match": false
+        },
+        {
+          "rank": 4,
+          "label": "Plucked_string_instrument",
+          "ja": "はじいて鳴らす弦楽器",
+          "score": 0.04967024833380838,
+          "match": false
+        },
+        {
+          "rank": 5,
+          "label": "Musical_instrument",
+          "ja": "楽器",
+          "score": 0.030230931746871758,
+          "match": false
+        }
+      ]
+    },
+    "train-horn.wav": {
+      "seconds": 5.0,
+      "sha256": "d2034b3832fc53d5b27cc09c1119dc6750e28a6241c592fffdff0bba7c1ee847",
+      "listening_targets": [
+        {
+          "rank": 1,
+          "label": "Train",
+          "ja": "列車",
+          "score": 0.8741352968786893,
+          "match": true
+        }
+      ],
+      "top_five": [
+        {
+          "rank": 1,
+          "label": "Train",
+          "ja": "列車",
+          "score": 0.8741352968786893,
+          "match": true
+        },
+        {
+          "rank": 2,
+          "label": "Rail_transport",
+          "ja": "鉄道の乗り物",
+          "score": 0.8481183369727692,
+          "match": true
+        },
+        {
+          "rank": 3,
+          "label": "Vehicle",
+          "ja": "乗り物",
+          "score": 0.7683748056826585,
+          "match": true
+        },
+        {
+          "rank": 4,
+          "label": "Alarm",
+          "ja": "警報・アラーム",
+          "score": 0.04529861413779141,
+          "match": false
+        },
+        {
+          "rank": 5,
+          "label": "Wind",
+          "ja": "風",
+          "score": 0.04183846241013717,
+          "match": false
+        }
+      ]
+    },
+    "bird-and-drum.wav": {
+      "seconds": 3.0,
+      "sha256": "959e3ae346f1a61e136080cad3c97f8a2fc7a08af714e309f2971a6352055c9c",
+      "listening_targets": [
+        {
+          "rank": 6,
+          "label": "Bird",
+          "ja": "鳥",
+          "score": 0.25105997851264844,
+          "match": true
+        },
+        {
+          "rank": 7,
+          "label": "Drum",
+          "ja": "太鼓・ドラム",
+          "score": 0.23672211190357992,
+          "match": false
+        }
+      ],
+      "top_five": [
+        {
+          "rank": 1,
+          "label": "Musical_instrument",
+          "ja": "楽器",
+          "score": 0.8837591854450406,
+          "match": true
+        },
+        {
+          "rank": 2,
+          "label": "Music",
+          "ja": "音楽",
+          "score": 0.8783590097556485,
+          "match": true
+        },
+        {
+          "rank": 3,
+          "label": "Percussion",
+          "ja": "打楽器",
+          "score": 0.8602327559538964,
+          "match": true
+        },
+        {
+          "rank": 4,
+          "label": "Drum_kit",
+          "ja": "ドラムセット",
+          "score": 0.6594203923847003,
+          "match": true
+        },
+        {
+          "rank": 5,
+          "label": "Animal",
+          "ja": "動物",
+          "score": 0.3297608748463616,
+          "match": true
+        }
+      ]
+    },
+    "bell-and-keys.wav": {
+      "seconds": 3.0,
+      "sha256": "70a2dc67021dc7fe7019aeb02ecfc333294954017b848b1513b4f5b885036fc4",
+      "listening_targets": [
+        {
+          "rank": 9,
+          "label": "Bell",
+          "ja": "鐘・ベル",
+          "score": 0.05285017127250735,
+          "match": false
+        },
+        {
+          "rank": 6,
+          "label": "Typing",
+          "ja": "キーを打つ音",
+          "score": 0.0901280241273478,
+          "match": false
+        }
+      ],
+      "top_five": [
+        {
+          "rank": 1,
+          "label": "Domestic_sounds_and_home_sounds",
+          "ja": "家庭の生活音",
+          "score": 0.46256802684160464,
+          "match": true
+        },
+        {
+          "rank": 2,
+          "label": "Music",
+          "ja": "音楽",
+          "score": 0.28849702572540276,
+          "match": true
+        },
+        {
+          "rank": 3,
+          "label": "Musical_instrument",
+          "ja": "楽器",
+          "score": 0.25413045923459326,
+          "match": true
+        },
+        {
+          "rank": 4,
+          "label": "Doorbell",
+          "ja": "玄関の呼び鈴",
+          "score": 0.19600328918671056,
+          "match": false
+        },
+        {
+          "rank": 5,
+          "label": "Clock",
+          "ja": "時計",
+          "score": 0.10368313482475286,
+          "match": false
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "models": {
+    "eff_linear": {
+      "macro_ap": 0.5903792981813487,
+      "threshold": 0.2426707491307457,
+      "micro_f1": 0.7002874535001691,
+      "best_epoch": 24,
+      "total_epochs": 25,
+      "config": {
+        "spec": "e",
+        "hidden": [],
+        "drop": 0.3,
+        "hidden_drop": 0.35,
+        "lr": 0.0015,
+        "wd": 0.05,
+        "mix": 0.0,
+        "loss": "bce",
+        "rms": true,
+        "prior": 0.0,
+        "epochs": 25,
+        "seed": 42,
+        "batch": 512,
+        "patience": 7
+      }
+    },
+    "ced_linear": {
+      "macro_ap": 0.6731867069234463,
+      "threshold": 0.25998642654855275,
+      "micro_f1": 0.7447862465137577,
+      "best_epoch": 20,
+      "total_epochs": 25,
+      "config": {
+        "spec": "d",
+        "hidden": [],
+        "drop": 0.3,
+        "hidden_drop": 0.35,
+        "lr": 0.0025,
+        "wd": 0.05,
+        "mix": 0.0,
+        "loss": "bce",
+        "rms": true,
+        "prior": 0.0,
+        "epochs": 25,
+        "seed": 42,
+        "batch": 512,
+        "patience": 7
+      }
+    },
+    "ced_warm": {
+      "macro_ap": 0.6724547709245329,
+      "threshold": 0.21040103693547,
+      "micro_f1": 0.7461756141574047,
+      "best_epoch": 8,
+      "total_epochs": 10,
+      "config": {
+        "seed": 42,
+        "epochs": 10,
+        "lr": 8e-06,
+        "head_lr": 0.00012,
+        "drop": 0.25,
+        "spec": "d",
+        "adapt": true,
+        "warm": true
+      }
+    },
+    "ced_mix": {
+      "macro_ap": 0.6873777526608461,
+      "threshold": 0.23221338445244596,
+      "micro_f1": 0.7548810500410172,
+      "best_epoch": 13,
+      "total_epochs": 20,
+      "config": {
+        "spec": "dml",
+        "hidden": [
+          1024
+        ],
+        "drop": 0.25,
+        "hidden_drop": 0.35,
+        "lr": 0.002,
+        "wd": 0.05,
+        "mix": 0.35,
+        "loss": "bce",
+        "rms": true,
+        "prior": 0.6,
+        "epochs": 45,
+        "seed": 42,
+        "batch": 512,
+        "patience": 7
+      }
+    },
+    "long_ced": {
+      "macro_ap": 0.6889140685997274,
+      "threshold": 0.27948172328129633,
+      "micro_f1": 0.7593110063811153,
+      "best_epoch": 16,
+      "total_epochs": 28,
+      "config": {
+        "spec": "dml",
+        "hidden": [
+          1024
+        ],
+        "drop": 0.3,
+        "hidden_drop": 0.4,
+        "lr": 0.0015,
+        "wd": 0.05,
+        "mix": 0.35,
+        "loss": "bce",
+        "rms": false,
+        "prior": 0.6,
+        "epochs": 75,
+        "seed": 42,
+        "batch": 512,
+        "patience": 12
+      }
+    },
+    "long_ced_73": {
+      "macro_ap": 0.6885731709456835,
+      "threshold": 0.24750940683367564,
+      "micro_f1": 0.7601536324262482,
+      "best_epoch": 13,
+      "total_epochs": 25,
+      "config": {
+        "spec": "dml",
+        "hidden": [
+          1024
+        ],
+        "drop": 0.3,
+        "hidden_drop": 0.4,
+        "lr": 0.0015,
+        "wd": 0.05,
+        "mix": 0.35,
+        "loss": "bce",
+        "rms": false,
+        "prior": 0.6,
+        "epochs": 75,
+        "seed": 73,
+        "batch": 512,
+        "patience": 12
+      }
+    },
+    "long_ced_137": {
+      "macro_ap": 0.6910209147078316,
+      "threshold": 0.2970588751792811,
+      "micro_f1": 0.7593774773647098,
+      "best_epoch": 12,
+      "total_epochs": 24,
+      "config": {
+        "spec": "dml",
+        "hidden": [
+          1024
+        ],
+        "drop": 0.3,
+        "hidden_drop": 0.4,
+        "lr": 0.0015,
+        "wd": 0.05,
+        "mix": 0.35,
+        "loss": "bce",
+        "rms": false,
+        "prior": 0.6,
+        "epochs": 75,
+        "seed": 137,
+        "batch": 512,
+        "patience": 12
+      }
+    }
+  },
+  "blends": {
+    "eff_ensemble": {
+      "macro_ap": 0.6766053905119864,
+      "threshold": 0.5020203805250196,
+      "micro_f1": 0.7460564505952131,
+      "heads": [
+        "long_eff",
+        "long_eff_73",
+        "long_eff_137",
+        "eff_mix",
+        "eff_mix_73",
+        "eff_mix_137",
+        "long_deep"
+      ]
+    },
+    "ced_ensemble": {
+      "macro_ap": 0.7003116809487528,
+      "threshold": 0.5019070409302379,
+      "micro_f1": 0.7685574959363147,
+      "heads": [
+        "long_ced",
+        "long_ced_73",
+        "long_ced_137",
+        "ced_mix",
+        "ced_mix_73",
+        "ced_mix_137",
+        "ced_deep",
+        "long_deep_ced"
+      ]
+    },
+    "deep": {
+      "macro_ap": 0.716951380050794,
+      "threshold": 0.4833259951334824,
+      "micro_f1": 0.7753139636092344,
+      "heads": [
+        "long_ced",
+        "long_ced_73",
+        "long_ced_137",
+        "long_eff",
+        "long_eff_73",
+        "long_eff_137",
+        "ced_deep",
+        "long_deep",
+        "long_deep_ced"
+      ]
+    },
+    "deep_triple_adapt": {
+      "macro_ap": 0.7218008174262802,
+      "threshold": 0.4779699179233893,
+      "micro_f1": 0.7773772529521442,
+      "heads": [
+        "long_ced",
+        "long_ced_73",
+        "long_ced_137",
+        "long_eff",
+        "long_eff_73",
+        "long_eff_137",
+        "ced_deep",
+        "long_deep",
+        "long_deep_ced",
+        "trio_mix",
+        "trio_mix_73",
+        "trio_mix_137",
+        "ced_adapt"
+      ]
+    }
+  },
+  "selected": "deep",
+  "evaluation": {
+    "macro_ap": 0.693296528048929,
+    "threshold": 0.4833259951334824,
+    "micro_f1": 0.6948425862176879,
+    "mean_precision_at_10": 0.917
+  }
+}

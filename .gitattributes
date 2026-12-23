@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.safetensors binary
+*.png binary
+*.wav binary
+*.whl binary

@@ -1,0 +1,17 @@
+{
+  "macro_ap": 0.6666210956096954,
+  "micro_ap": 0.7316304993345005,
+  "threshold": 0.24671133583068383,
+  "micro_precision": 0.7860363155064731,
+  "micro_recall": 0.594916103180566,
+  "micro_f1": 0.6772509399333583,
+  "macro_f1": 0.5892934431943206,
+  "empty_rate": 0.032626815908549656,
+  "zero_f1_labels": 0,
+  "mean_tags": 2.878899738032865,
+  "mean_precision_at_10": 0.897,
+  "true_positives": 19004,
+  "positives": 31944,
+  "false_positives": 5173,
+  "missed": 12940
+}

@@ -1,0 +1,47 @@
+{
+  "birdsong.wav": {
+    "title": "Carduelis chloris song.ogg",
+    "author": "Hugo.arg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Carduelis_chloris_song.ogg",
+    "source_revision": "https://commons.wikimedia.org/w/index.php?title=File:Carduelis_chloris_song.ogg&oldid=848419265",
+    "original_sha256": "9cec1878fc47030d43f979bca924cb64e89716f1a188f7b1af3aa937de702110",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "checked": "2026-12-23"
+  },
+  "dog.wav": {
+    "title": "Ladrido perro.ogg",
+    "author": "Edo.pt2",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Ladrido_perro.ogg",
+    "source_revision": "https://commons.wikimedia.org/w/index.php?title=File:Ladrido_perro.ogg&oldid=1201637134",
+    "original_sha256": "6646b8ab52930a967d01ec19158185599b4573d0b00507e7da21df89ebafad53",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "checked": "2026-12-23"
+  },
+  "typing.wav": {
+    "title": "Typing - Model F 122 1984.ogg",
+    "author": "Raymangold22",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Typing_-_Model_F_122_1984.ogg",
+    "source_revision": "https://commons.wikimedia.org/w/index.php?title=File:Typing_-_Model_F_122_1984.ogg&oldid=487017850",
+    "original_sha256": "12476e69823fd7d41ec985e3f8378a22e1eb11e88ff1416710e64bf5122ceb43",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "checked": "2026-12-23"
+  },
+  "glass.wav": {
+    "title": "GLASS BELL TAPPING SOUND.wav",
+    "author": "Muldoonsamuel55",
+    "source_page": "https://commons.wikimedia.org/wiki/File:GLASS_BELL_TAPPING_SOUND.wav",
+    "source_revision": "https://commons.wikimedia.org/w/index.php?title=File:GLASS_BELL_TAPPING_SOUND.wav&oldid=1264850188",
+    "original_sha256": "41916fd1ef832d039bd965590ba4092b593c4a772eaf2dfcd3ec8df2e708c287",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "checked": "2026-12-23"
+  },
+  "train-horn.wav": {
+    "title": "Prime PM-990.ogg",
+    "author": "HarveyHenkelmann",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Prime_PM-990.ogg",
+    "source_revision": "https://commons.wikimedia.org/w/index.php?title=File:Prime_PM-990.ogg&oldid=1255339799",
+    "original_sha256": "9f792e1abb06e0996d00c7c52ccaf5bc3ae24ce180145cfb58cbed88128af8cf",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "checked": "2026-12-23"
+  }
+}

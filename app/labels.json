@@ -1,0 +1,1002 @@
+[
+  {
+    "label": "Accelerating_and_revving_and_vroom",
+    "ja": "加速・空ぶかし",
+    "audio_index": 353
+  },
+  {
+    "label": "Accordion",
+    "ja": "アコーディオン",
+    "audio_index": 209
+  },
+  {
+    "label": "Acoustic_guitar",
+    "ja": "アコースティックギター",
+    "audio_index": 143
+  },
+  {
+    "label": "Aircraft",
+    "ja": "航空機",
+    "audio_index": 335
+  },
+  {
+    "label": "Alarm",
+    "ja": "警報・アラーム",
+    "audio_index": 388
+  },
+  {
+    "label": "Animal",
+    "ja": "動物",
+    "audio_index": 72
+  },
+  {
+    "label": "Applause",
+    "ja": "拍手喝采",
+    "audio_index": 67
+  },
+  {
+    "label": "Bark",
+    "ja": "犬のほえ声",
+    "audio_index": 75
+  },
+  {
+    "label": "Bass_drum",
+    "ja": "バスドラム",
+    "audio_index": 168
+  },
+  {
+    "label": "Bass_guitar",
+    "ja": "ベースギター",
+    "audio_index": 142
+  },
+  {
+    "label": "Bathtub_(filling_or_washing)",
+    "ja": "浴槽への給水・洗い音",
+    "audio_index": 372
+  },
+  {
+    "label": "Bell",
+    "ja": "鐘・ベル",
+    "audio_index": 200
+  },
+  {
+    "label": "Bicycle",
+    "ja": "自転車",
+    "audio_index": 341
+  },
+  {
+    "label": "Bicycle_bell",
+    "ja": "自転車のベル",
+    "audio_index": 203
+  },
+  {
+    "label": "Bird",
+    "ja": "鳥",
+    "audio_index": 111
+  },
+  {
+    "label": "Bird_vocalization_and_bird_call_and_bird_song",
+    "ja": "鳥の鳴き声",
+    "audio_index": 112
+  },
+  {
+    "label": "Boat_and_Water_vehicle",
+    "ja": "船・水上の乗り物",
+    "audio_index": 301
+  },
+  {
+    "label": "Boiling",
+    "ja": "沸騰音",
+    "audio_index": 456
+  },
+  {
+    "label": "Boom",
+    "ja": "低い轟音",
+    "audio_index": 436
+  },
+  {
+    "label": "Bowed_string_instrument",
+    "ja": "弓でこする弦楽器",
+    "audio_index": 189
+  },
+  {
+    "label": "Brass_instrument",
+    "ja": "金管楽器",
+    "audio_index": 185
+  },
+  {
+    "label": "Breathing",
+    "ja": "呼吸音",
+    "audio_index": 41
+  },
+  {
+    "label": "Burping_and_eructation",
+    "ja": "げっぷ",
+    "audio_index": 58
+  },
+  {
+    "label": "Bus",
+    "ja": "バス",
+    "audio_index": 321
+  },
+  {
+    "label": "Buzz",
+    "ja": "ブーンという音",
+    "audio_index": 130
+  },
+  {
+    "label": "Camera",
+    "ja": "カメラ",
+    "audio_index": 416
+  },
+  {
+    "label": "Car",
+    "ja": "自動車",
+    "audio_index": 307
+  },
+  {
+    "label": "Car_passing_by",
+    "ja": "車の通過音",
+    "audio_index": 314
+  },
+  {
+    "label": "Cat",
+    "ja": "猫",
+    "audio_index": 81
+  },
+  {
+    "label": "Chatter",
+    "ja": "ざわざわした話し声",
+    "audio_index": 68
+  },
+  {
+    "label": "Cheering",
+    "ja": "歓声",
+    "audio_index": 66
+  },
+  {
+    "label": "Chewing_and_mastication",
+    "ja": "物をかむ音",
+    "audio_index": 54
+  },
+  {
+    "label": "Chicken_and_rooster",
+    "ja": "ニワトリ・雄鶏",
+    "audio_index": 99
+  },
+  {
+    "label": "Child_speech_and_kid_speaking",
+    "ja": "子どもの話し声",
+    "audio_index": 3
+  },
+  {
+    "label": "Chime",
+    "ja": "チャイム",
+    "audio_index": 205
+  },
+  {
+    "label": "Chink_and_clink",
+    "ja": "チン・カチンという音",
+    "audio_index": 442
+  },
+  {
+    "label": "Chirp_and_tweet",
+    "ja": "さえずり",
+    "audio_index": 113
+  },
+  {
+    "label": "Chuckle_and_chortle",
+    "ja": "含み笑い",
+    "audio_index": 21
+  },
+  {
+    "label": "Church_bell",
+    "ja": "教会の鐘",
+    "audio_index": 201
+  },
+  {
+    "label": "Clapping",
+    "ja": "手をたたく音",
+    "audio_index": 63
+  },
+  {
+    "label": "Clock",
+    "ja": "時計",
+    "audio_index": 406
+  },
+  {
+    "label": "Coin_(dropping)",
+    "ja": "硬貨の落下音",
+    "audio_index": 380
+  },
+  {
+    "label": "Computer_keyboard",
+    "ja": "パソコンのキーボード",
+    "audio_index": 386
+  },
+  {
+    "label": "Conversation",
+    "ja": "会話",
+    "audio_index": 4
+  },
+  {
+    "label": "Cough",
+    "ja": "せき",
+    "audio_index": 47
+  },
+  {
+    "label": "Cowbell",
+    "ja": "カウベル",
+    "audio_index": 92
+  },
+  {
+    "label": "Crack",
+    "ja": "パキッという音",
+    "audio_index": 440
+  },
+  {
+    "label": "Crackle",
+    "ja": "パチパチという音",
+    "audio_index": 299
+  },
+  {
+    "label": "Crash_cymbal",
+    "ja": "クラッシュシンバル",
+    "audio_index": -1
+  },
+  {
+    "label": "Cricket",
+    "ja": "コオロギ",
+    "audio_index": 127
+  },
+  {
+    "label": "Crow",
+    "ja": "カラス",
+    "audio_index": 117
+  },
+  {
+    "label": "Crowd",
+    "ja": "群衆",
+    "audio_index": 69
+  },
+  {
+    "label": "Crumpling_and_crinkling",
+    "ja": "くしゃくしゃにする音",
+    "audio_index": 479
+  },
+  {
+    "label": "Crushing",
+    "ja": "押しつぶす音",
+    "audio_index": 478
+  },
+  {
+    "label": "Crying_and_sobbing",
+    "ja": "泣き声・すすり泣き",
+    "audio_index": 22
+  },
+  {
+    "label": "Cupboard_open_or_close",
+    "ja": "戸棚の開閉音",
+    "audio_index": 362
+  },
+  {
+    "label": "Cutlery_and_silverware",
+    "ja": "ナイフ・フォークなどの食器",
+    "audio_index": 365
+  },
+  {
+    "label": "Cymbal",
+    "ja": "シンバル",
+    "audio_index": 171
+  },
+  {
+    "label": "Dishes_and_pots_and_pans",
+    "ja": "食器・鍋・フライパン",
+    "audio_index": 364
+  },
+  {
+    "label": "Dog",
+    "ja": "犬",
+    "audio_index": 74
+  },
+  {
+    "label": "Domestic_animals_and_pets",
+    "ja": "飼育動物・ペット",
+    "audio_index": 73
+  },
+  {
+    "label": "Domestic_sounds_and_home_sounds",
+    "ja": "家庭の生活音",
+    "audio_index": -1
+  },
+  {
+    "label": "Door",
+    "ja": "ドア",
+    "audio_index": 354
+  },
+  {
+    "label": "Doorbell",
+    "ja": "玄関の呼び鈴",
+    "audio_index": 355
+  },
+  {
+    "label": "Drawer_open_or_close",
+    "ja": "引き出しの開閉音",
+    "audio_index": 363
+  },
+  {
+    "label": "Drill",
+    "ja": "ドリル",
+    "audio_index": 425
+  },
+  {
+    "label": "Drip",
+    "ja": "しずくが落ちる音",
+    "audio_index": 448
+  },
+  {
+    "label": "Drum",
+    "ja": "太鼓・ドラム",
+    "audio_index": 164
+  },
+  {
+    "label": "Drum_kit",
+    "ja": "ドラムセット",
+    "audio_index": 162
+  },
+  {
+    "label": "Electric_guitar",
+    "ja": "エレキギター",
+    "audio_index": 141
+  },
+  {
+    "label": "Engine",
+    "ja": "エンジン",
+    "audio_index": 343
+  },
+  {
+    "label": "Engine_starting",
+    "ja": "エンジンの始動音",
+    "audio_index": 351
+  },
+  {
+    "label": "Explosion",
+    "ja": "爆発音",
+    "audio_index": 426
+  },
+  {
+    "label": "Fart",
+    "ja": "おなら",
+    "audio_index": 60
+  },
+  {
+    "label": "Female_singing",
+    "ja": "女性の歌声",
+    "audio_index": 33
+  },
+  {
+    "label": "Female_speech_and_woman_speaking",
+    "ja": "女性の話し声",
+    "audio_index": 2
+  },
+  {
+    "label": "Fill_(with_liquid)",
+    "ja": "液体を満たす音",
+    "audio_index": 452
+  },
+  {
+    "label": "Finger_snapping",
+    "ja": "指を鳴らす音",
+    "audio_index": 62
+  },
+  {
+    "label": "Fire",
+    "ja": "火の音",
+    "audio_index": 298
+  },
+  {
+    "label": "Fireworks",
+    "ja": "花火",
+    "audio_index": 432
+  },
+  {
+    "label": "Fixed-wing_aircraft_and_airplane",
+    "ja": "飛行機（固定翼機）",
+    "audio_index": 340
+  },
+  {
+    "label": "Fowl",
+    "ja": "家禽・水鳥などの鳥",
+    "audio_index": 98
+  },
+  {
+    "label": "Frog",
+    "ja": "カエル",
+    "audio_index": 132
+  },
+  {
+    "label": "Frying_(food)",
+    "ja": "炒め物・揚げ物の音",
+    "audio_index": 367
+  },
+  {
+    "label": "Gasp",
+    "ja": "はっと息をのむ音",
+    "audio_index": 44
+  },
+  {
+    "label": "Giggle",
+    "ja": "くすくす笑い",
+    "audio_index": 18
+  },
+  {
+    "label": "Glass",
+    "ja": "ガラスの音",
+    "audio_index": 441
+  },
+  {
+    "label": "Glockenspiel",
+    "ja": "グロッケン（鉄琴）",
+    "audio_index": 181
+  },
+  {
+    "label": "Gong",
+    "ja": "ゴング・銅鑼",
+    "audio_index": 177
+  },
+  {
+    "label": "Growling",
+    "ja": "うなり声",
+    "audio_index": 79
+  },
+  {
+    "label": "Guitar",
+    "ja": "ギター",
+    "audio_index": 140
+  },
+  {
+    "label": "Gull_and_seagull",
+    "ja": "カモメ",
+    "audio_index": -1
+  },
+  {
+    "label": "Gunshot_and_gunfire",
+    "ja": "銃声",
+    "audio_index": 427
+  },
+  {
+    "label": "Gurgling",
+    "ja": "ゴボゴボという音",
+    "audio_index": 297
+  },
+  {
+    "label": "Hammer",
+    "ja": "ハンマー",
+    "audio_index": 419
+  },
+  {
+    "label": "Hands",
+    "ja": "手の音",
+    "audio_index": 61
+  },
+  {
+    "label": "Harmonica",
+    "ja": "ハーモニカ",
+    "audio_index": 208
+  },
+  {
+    "label": "Harp",
+    "ja": "ハープ",
+    "audio_index": 199
+  },
+  {
+    "label": "Hi-hat",
+    "ja": "ハイハット",
+    "audio_index": 172
+  },
+  {
+    "label": "Hiss",
+    "ja": "シューという音",
+    "audio_index": 84
+  },
+  {
+    "label": "Human_group_actions",
+    "ja": "人々の集団動作音",
+    "audio_index": -1
+  },
+  {
+    "label": "Human_voice",
+    "ja": "人の声",
+    "audio_index": -1
+  },
+  {
+    "label": "Idling",
+    "ja": "アイドリング",
+    "audio_index": 352
+  },
+  {
+    "label": "Insect",
+    "ja": "昆虫",
+    "audio_index": 126
+  },
+  {
+    "label": "Keyboard_(musical)",
+    "ja": "鍵盤楽器",
+    "audio_index": 152
+  },
+  {
+    "label": "Keys_jangling",
+    "ja": "鍵のじゃらじゃら音",
+    "audio_index": 379
+  },
+  {
+    "label": "Knock",
+    "ja": "ノック",
+    "audio_index": 359
+  },
+  {
+    "label": "Laughter",
+    "ja": "笑い声",
+    "audio_index": 16
+  },
+  {
+    "label": "Liquid",
+    "ja": "液体の音",
+    "audio_index": 444
+  },
+  {
+    "label": "Livestock_and_farm_animals_and_working_animals",
+    "ja": "家畜・農場の動物・使役動物",
+    "audio_index": 86
+  },
+  {
+    "label": "Male_singing",
+    "ja": "男性の歌声",
+    "audio_index": 32
+  },
+  {
+    "label": "Male_speech_and_man_speaking",
+    "ja": "男性の話し声",
+    "audio_index": 1
+  },
+  {
+    "label": "Mallet_percussion",
+    "ja": "マレットでたたく打楽器",
+    "audio_index": 179
+  },
+  {
+    "label": "Marimba_and_xylophone",
+    "ja": "マリンバ・木琴",
+    "audio_index": 180
+  },
+  {
+    "label": "Mechanical_fan",
+    "ja": "扇風機・送風機",
+    "audio_index": 412
+  },
+  {
+    "label": "Mechanisms",
+    "ja": "機械の作動音",
+    "audio_index": 404
+  },
+  {
+    "label": "Meow",
+    "ja": "猫の鳴き声",
+    "audio_index": 83
+  },
+  {
+    "label": "Microwave_oven",
+    "ja": "電子レンジ",
+    "audio_index": 368
+  },
+  {
+    "label": "Motor_vehicle_(road)",
+    "ja": "道路を走る原動機付き車両",
+    "audio_index": 306
+  },
+  {
+    "label": "Motorcycle",
+    "ja": "オートバイ",
+    "audio_index": 326
+  },
+  {
+    "label": "Music",
+    "ja": "音楽",
+    "audio_index": 137
+  },
+  {
+    "label": "Musical_instrument",
+    "ja": "楽器",
+    "audio_index": 138
+  },
+  {
+    "label": "Ocean",
+    "ja": "海の音",
+    "audio_index": 294
+  },
+  {
+    "label": "Organ",
+    "ja": "オルガン",
+    "audio_index": 155
+  },
+  {
+    "label": "Packing_tape_and_duct_tape",
+    "ja": "梱包テープ・ダクトテープ",
+    "audio_index": -1
+  },
+  {
+    "label": "Percussion",
+    "ja": "打楽器",
+    "audio_index": 161
+  },
+  {
+    "label": "Piano",
+    "ja": "ピアノ",
+    "audio_index": 153
+  },
+  {
+    "label": "Plucked_string_instrument",
+    "ja": "はじいて鳴らす弦楽器",
+    "audio_index": 139
+  },
+  {
+    "label": "Pour",
+    "ja": "液体を注ぐ音",
+    "audio_index": 449
+  },
+  {
+    "label": "Power_tool",
+    "ja": "電動工具",
+    "audio_index": 424
+  },
+  {
+    "label": "Printer",
+    "ja": "プリンター",
+    "audio_index": 415
+  },
+  {
+    "label": "Purr",
+    "ja": "猫の喉鳴らし",
+    "audio_index": 82
+  },
+  {
+    "label": "Race_car_and_auto_racing",
+    "ja": "レーシングカー・自動車レース",
+    "audio_index": 315
+  },
+  {
+    "label": "Rail_transport",
+    "ja": "鉄道の乗り物",
+    "audio_index": 328
+  },
+  {
+    "label": "Rain",
+    "ja": "雨",
+    "audio_index": 289
+  },
+  {
+    "label": "Raindrop",
+    "ja": "雨粒",
+    "audio_index": 290
+  },
+  {
+    "label": "Ratchet_and_pawl",
+    "ja": "ラチェット機構の音",
+    "audio_index": 405
+  },
+  {
+    "label": "Rattle",
+    "ja": "カタカタという音",
+    "audio_index": 135
+  },
+  {
+    "label": "Rattle_(instrument)",
+    "ja": "ガラガラ（楽器）",
+    "audio_index": 175
+  },
+  {
+    "label": "Respiratory_sounds",
+    "ja": "呼吸に関する音",
+    "audio_index": -1
+  },
+  {
+    "label": "Ringtone",
+    "ja": "電話の着信音",
+    "audio_index": 391
+  },
+  {
+    "label": "Run",
+    "ja": "走る音",
+    "audio_index": 51
+  },
+  {
+    "label": "Sawing",
+    "ja": "のこぎりで切る音",
+    "audio_index": 421
+  },
+  {
+    "label": "Scissors",
+    "ja": "はさみ",
+    "audio_index": 381
+  },
+  {
+    "label": "Scratching_(performance_technique)",
+    "ja": "スクラッチ（DJ演奏）",
+    "audio_index": 215
+  },
+  {
+    "label": "Screaming",
+    "ja": "悲鳴",
+    "audio_index": 14
+  },
+  {
+    "label": "Screech",
+    "ja": "耳をつく甲高い音",
+    "audio_index": -1
+  },
+  {
+    "label": "Shatter",
+    "ja": "砕け散る音",
+    "audio_index": 443
+  },
+  {
+    "label": "Shout",
+    "ja": "大声の呼びかけ",
+    "audio_index": 8
+  },
+  {
+    "label": "Sigh",
+    "ja": "ため息",
+    "audio_index": 26
+  },
+  {
+    "label": "Singing",
+    "ja": "歌声",
+    "audio_index": 27
+  },
+  {
+    "label": "Sink_(filling_or_washing)",
+    "ja": "流しへの給水・洗い音",
+    "audio_index": 371
+  },
+  {
+    "label": "Siren",
+    "ja": "サイレン",
+    "audio_index": 396
+  },
+  {
+    "label": "Skateboard",
+    "ja": "スケートボード",
+    "audio_index": 342
+  },
+  {
+    "label": "Slam",
+    "ja": "バタンと閉まる音",
+    "audio_index": 358
+  },
+  {
+    "label": "Sliding_door",
+    "ja": "引き戸",
+    "audio_index": 357
+  },
+  {
+    "label": "Snare_drum",
+    "ja": "スネアドラム",
+    "audio_index": 165
+  },
+  {
+    "label": "Sneeze",
+    "ja": "くしゃみ",
+    "audio_index": 49
+  },
+  {
+    "label": "Speech",
+    "ja": "話し声",
+    "audio_index": 0
+  },
+  {
+    "label": "Speech_synthesizer",
+    "ja": "合成音声",
+    "audio_index": 7
+  },
+  {
+    "label": "Splash_and_splatter",
+    "ja": "水はね・飛び散る音",
+    "audio_index": 445
+  },
+  {
+    "label": "Squeak",
+    "ja": "キュッ・キーッという音",
+    "audio_index": 361
+  },
+  {
+    "label": "Stream",
+    "ja": "小川の流れ",
+    "audio_index": 292
+  },
+  {
+    "label": "Strum",
+    "ja": "弦をかき鳴らす音",
+    "audio_index": 146
+  },
+  {
+    "label": "Subway_and_metro_and_underground",
+    "ja": "地下鉄",
+    "audio_index": 334
+  },
+  {
+    "label": "Tabla",
+    "ja": "タブラ",
+    "audio_index": 170
+  },
+  {
+    "label": "Tambourine",
+    "ja": "タンバリン",
+    "audio_index": 174
+  },
+  {
+    "label": "Tap",
+    "ja": "軽くたたく音",
+    "audio_index": 360
+  },
+  {
+    "label": "Tearing",
+    "ja": "引き裂く音",
+    "audio_index": 480
+  },
+  {
+    "label": "Telephone",
+    "ja": "電話",
+    "audio_index": 389
+  },
+  {
+    "label": "Thump_and_thud",
+    "ja": "ドスンという音",
+    "audio_index": 460
+  },
+  {
+    "label": "Thunder",
+    "ja": "雷鳴",
+    "audio_index": 287
+  },
+  {
+    "label": "Thunderstorm",
+    "ja": "雷雨",
+    "audio_index": 286
+  },
+  {
+    "label": "Tick",
+    "ja": "カチッという短い音",
+    "audio_index": 407
+  },
+  {
+    "label": "Tick-tock",
+    "ja": "時計のチクタク音",
+    "audio_index": 408
+  },
+  {
+    "label": "Toilet_flush",
+    "ja": "トイレを流す音",
+    "audio_index": 374
+  },
+  {
+    "label": "Tools",
+    "ja": "工具・道具",
+    "audio_index": 418
+  },
+  {
+    "label": "Traffic_noise_and_roadway_noise",
+    "ja": "道路交通の騒音",
+    "audio_index": 327
+  },
+  {
+    "label": "Train",
+    "ja": "列車",
+    "audio_index": 329
+  },
+  {
+    "label": "Trickle_and_dribble",
+    "ja": "ちょろちょろ流れる音",
+    "audio_index": 450
+  },
+  {
+    "label": "Truck",
+    "ja": "トラック",
+    "audio_index": 316
+  },
+  {
+    "label": "Trumpet",
+    "ja": "トランペット",
+    "audio_index": 187
+  },
+  {
+    "label": "Typewriter",
+    "ja": "タイプライター",
+    "audio_index": 385
+  },
+  {
+    "label": "Typing",
+    "ja": "キーを打つ音",
+    "audio_index": 384
+  },
+  {
+    "label": "Vehicle",
+    "ja": "乗り物",
+    "audio_index": 300
+  },
+  {
+    "label": "Vehicle_horn_and_car_horn_and_honking",
+    "ja": "クラクション",
+    "audio_index": 308
+  },
+  {
+    "label": "Walk_and_footsteps",
+    "ja": "歩く音・足音",
+    "audio_index": 53
+  },
+  {
+    "label": "Water",
+    "ja": "水の音",
+    "audio_index": 288
+  },
+  {
+    "label": "Water_tap_and_faucet",
+    "ja": "水道の蛇口",
+    "audio_index": 370
+  },
+  {
+    "label": "Waves_and_surf",
+    "ja": "波・寄せ波",
+    "audio_index": 295
+  },
+  {
+    "label": "Whispering",
+    "ja": "ささやき声",
+    "audio_index": 15
+  },
+  {
+    "label": "Whoosh_and_swoosh_and_swish",
+    "ja": "ヒュッ・シュッという音",
+    "audio_index": 459
+  },
+  {
+    "label": "Wild_animals",
+    "ja": "野生動物",
+    "audio_index": 108
+  },
+  {
+    "label": "Wind",
+    "ja": "風",
+    "audio_index": 283
+  },
+  {
+    "label": "Wind_chime",
+    "ja": "風鈴・ウィンドチャイム",
+    "audio_index": 206
+  },
+  {
+    "label": "Wind_instrument_and_woodwind_instrument",
+    "ja": "管楽器・木管楽器",
+    "audio_index": 195
+  },
+  {
+    "label": "Wood",
+    "ja": "木の音",
+    "audio_index": 437
+  },
+  {
+    "label": "Writing",
+    "ja": "筆記音",
+    "audio_index": 387
+  },
+  {
+    "label": "Yell",
+    "ja": "叫び声",
+    "audio_index": 11
+  },
+  {
+    "label": "Zipper_(clothing)",
+    "ja": "ファスナー（衣類）",
+    "audio_index": 378
+  }
+]

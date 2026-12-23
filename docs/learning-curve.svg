@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460" role="img" aria-labelledby="title desc">
+  <title id="title">テイク帳の学習損失と検証 mAP</title>
+  <desc id="desc">results/history.json に記録した全 17 回の結果です。学習損失は全体として下がり、検証 mAP は 5 回目に最高値の 0.684141 を記録しました。</desc>
+  <rect width="1280" height="460" fill="#fff"/>
+  <g font-family="Yu Gothic UI, Meiryo, Noto Sans CJK JP, sans-serif" font-size="20" fill="#27463e">
+    <text x="35" y="44" font-weight="700" font-size="30" fill="#316593">学習損失</text>
+    <text x="35" y="78" font-size="21">二値交差エントロピー　小さいほど良い</text>
+    <line x1="104" y1="366" x2="584" y2="366" stroke="#99ada4" stroke-width="1.5"/>
+    <text x="90" y="373" text-anchor="end" font-family="Arial, sans-serif">0.012</text>
+    <line x1="104" y1="302.5" x2="584" y2="302.5" stroke="#d9e4e1" stroke-width="1.5"/>
+    <text x="90" y="309.5" text-anchor="end" font-family="Arial, sans-serif">0.015</text>
+    <line x1="104" y1="239" x2="584" y2="239" stroke="#d9e4e1" stroke-width="1.5"/>
+    <text x="90" y="246" text-anchor="end" font-family="Arial, sans-serif">0.018</text>
+    <line x1="104" y1="175.5" x2="584" y2="175.5" stroke="#d9e4e1" stroke-width="1.5"/>
+    <text x="90" y="182.5" text-anchor="end" font-family="Arial, sans-serif">0.021</text>
+    <line x1="104" y1="112" x2="584" y2="112" stroke="#d9e4e1" stroke-width="1.5"/>
+    <text x="90" y="119" text-anchor="end" font-family="Arial, sans-serif">0.024</text>
+    <line x1="224" y1="112" x2="224" y2="366" stroke="#b24b12" stroke-width="2" stroke-dasharray="5 5"/>
+    <text x="104" y="397" text-anchor="middle" font-family="Arial, sans-serif">1</text>
+    <text x="164" y="397" text-anchor="middle" font-family="Arial, sans-serif">3</text>
+    <text x="224" y="397" text-anchor="middle" font-family="Arial, sans-serif" fill="#a4410a" font-weight="bold">5</text>
+    <text x="284" y="397" text-anchor="middle" font-family="Arial, sans-serif">7</text>
+    <text x="344" y="397" text-anchor="middle" font-family="Arial, sans-serif">9</text>
+    <text x="404" y="397" text-anchor="middle" font-family="Arial, sans-serif">11</text>
+    <text x="464" y="397" text-anchor="middle" font-family="Arial, sans-serif">13</text>
+    <text x="524" y="397" text-anchor="middle" font-family="Arial, sans-serif">15</text>
+    <text x="584" y="397" text-anchor="middle" font-family="Arial, sans-serif">17</text>
+    <text x="344" y="437" text-anchor="middle">エポック</text>
+    <polyline points="104,126.827 134,189.843 164,227.789 194,231.804 224,270.857 254,224.219 284,260.643 314,277.429 344,283.105 374,325.132 404,303.012 434,276.295 464,301.39 494,347.839 524,327.199 554,312.706 584,319.566" fill="none" stroke="#316593" stroke-linejoin="round" stroke-width="3.6"/>
+    <circle cx="104" cy="126.827" r="4.5" fill="#316593" stroke="white" stroke-width="1.5"><title>1 回目 0.02329951</title></circle>
+    <circle cx="134" cy="189.843" r="4.5" fill="#316593" stroke="white" stroke-width="1.5"><title>2 回目 0.02032236</title></circle>
+    <circle cx="164" cy="227.789" r="4.5" fill="#316593" stroke="white" stroke-width="1.5"><title>3 回目 0.01852964</title></circle>
+    <circle cx="194" cy="231.804" r="4.5" fill="#316593" stroke="white" stroke-width="1.5"><title>4 回目 0.01833995</title></circle>
+    <circle cx="224" cy="270.857" r="7.5" fill="#b24b12" stroke="white" stroke-width="1.5"><title>5 回目 0.01649493</title></circle>
+    <circle cx="254" cy="224.219" r="4.5" fill="#316593" stroke="white" stroke-width="1.5"><title>6 回目 0.01869833</title></circle>
+    <circle cx="284" cy="260.643" r="4.5" fill="#316593" stroke="white" stroke-width="1.5"><title>7 回目 0.01697751</title></circle>
+    <circle cx="314" cy="277.429" r="4.5" fill="#316593" stroke="white" stroke-width="1.5"><title>8 回目 0.01618448</title></circle>
+    <circle cx="344" cy="283.105" r="4.5" fill="#316593" stroke="white" stroke-width="1.5"><title>9 回目 0.01591628</title></circle>
+    <circle cx="374" cy="325.132" r="4.5" fill="#316593" stroke="white" stroke-width="1.5"><title>10 回目 0.01393076</title></circle>
+    <circle cx="404" cy="303.012" r="4.5" fill="#316593" stroke="white" stroke-width="1.5"><title>11 回目 0.01497583</title></circle>
+    <circle cx="434" cy="276.295" r="4.5" fill="#316593" stroke="white" stroke-width="1.5"><title>12 回目 0.01623802</title></circle>
+    <circle cx="464" cy="301.39" r="4.5" fill="#316593" stroke="white" stroke-width="1.5"><title>13 回目 0.01505242</title></circle>
+    <circle cx="494" cy="347.839" r="4.5" fill="#316593" stroke="white" stroke-width="1.5"><title>14 回目 0.01285798</title></circle>
+    <circle cx="524" cy="327.199" r="4.5" fill="#316593" stroke="white" stroke-width="1.5"><title>15 回目 0.01383311</title></circle>
+    <circle cx="554" cy="312.706" r="4.5" fill="#316593" stroke="white" stroke-width="1.5"><title>16 回目 0.01451782</title></circle>
+    <circle cx="584" cy="319.566" r="4.5" fill="#316593" stroke="white" stroke-width="1.5"><title>17 回目 0.01419375</title></circle>
+    <text x="671" y="44" font-weight="700" font-size="30" fill="#00694e">検証 mAP</text>
+    <text x="671" y="78" font-size="21">最高値は 5 回目の 0.684141</text>
+    <line x1="740" y1="366" x2="1220" y2="366" stroke="#99ada4" stroke-width="1.5"/>
+    <text x="726" y="373" text-anchor="end" font-family="Arial, sans-serif">0.668</text>
+    <line x1="740" y1="302.5" x2="1220" y2="302.5" stroke="#d9e4e1" stroke-width="1.5"/>
+    <text x="726" y="309.5" text-anchor="end" font-family="Arial, sans-serif">0.673</text>
+    <line x1="740" y1="239" x2="1220" y2="239" stroke="#d9e4e1" stroke-width="1.5"/>
+    <text x="726" y="246" text-anchor="end" font-family="Arial, sans-serif">0.678</text>
+    <line x1="740" y1="175.5" x2="1220" y2="175.5" stroke="#d9e4e1" stroke-width="1.5"/>
+    <text x="726" y="182.5" text-anchor="end" font-family="Arial, sans-serif">0.683</text>
+    <line x1="740" y1="112" x2="1220" y2="112" stroke="#d9e4e1" stroke-width="1.5"/>
+    <text x="726" y="119" text-anchor="end" font-family="Arial, sans-serif">0.688</text>
+    <line x1="860" y1="112" x2="860" y2="366" stroke="#b24b12" stroke-width="2" stroke-dasharray="5 5"/>
+    <text x="740" y="397" text-anchor="middle" font-family="Arial, sans-serif">1</text>
+    <text x="800" y="397" text-anchor="middle" font-family="Arial, sans-serif">3</text>
+    <text x="860" y="397" text-anchor="middle" font-family="Arial, sans-serif" fill="#a4410a" font-weight="bold">5</text>
+    <text x="920" y="397" text-anchor="middle" font-family="Arial, sans-serif">7</text>
+    <text x="980" y="397" text-anchor="middle" font-family="Arial, sans-serif">9</text>
+    <text x="1040" y="397" text-anchor="middle" font-family="Arial, sans-serif">11</text>
+    <text x="1100" y="397" text-anchor="middle" font-family="Arial, sans-serif">13</text>
+    <text x="1160" y="397" text-anchor="middle" font-family="Arial, sans-serif">15</text>
+    <text x="1220" y="397" text-anchor="middle" font-family="Arial, sans-serif">17</text>
+    <text x="980" y="437" text-anchor="middle">エポック</text>
+    <polyline points="740,339.136 770,244.932 800,213.531 830,177.596 860,161.005 890,211.872 920,161.144 950,181.197 980,212.319 1010,175.844 1040,177.146 1070,173.121 1100,194.613 1130,190.587 1160,186.063 1190,185.134 1220,198.342" fill="none" stroke="#00694e" stroke-linejoin="round" stroke-width="3.6"/>
+    <circle cx="740" cy="339.136" r="4.5" fill="#00694e" stroke="white" stroke-width="1.5"><title>1 回目 0.67011527</title></circle>
+    <circle cx="770" cy="244.932" r="4.5" fill="#00694e" stroke="white" stroke-width="1.5"><title>2 回目 0.67753290</title></circle>
+    <circle cx="800" cy="213.531" r="4.5" fill="#00694e" stroke="white" stroke-width="1.5"><title>3 回目 0.68000545</title></circle>
+    <circle cx="830" cy="177.596" r="4.5" fill="#00694e" stroke="white" stroke-width="1.5"><title>4 回目 0.68283497</title></circle>
+    <circle cx="860" cy="161.005" r="7.5" fill="#b24b12" stroke="white" stroke-width="1.5"><title>5 回目 0.68414137</title></circle>
+    <circle cx="890" cy="211.872" r="4.5" fill="#00694e" stroke="white" stroke-width="1.5"><title>6 回目 0.68013608</title></circle>
+    <circle cx="920" cy="161.144" r="4.5" fill="#00694e" stroke="white" stroke-width="1.5"><title>7 回目 0.68413042</title></circle>
+    <circle cx="950" cy="181.197" r="4.5" fill="#00694e" stroke="white" stroke-width="1.5"><title>8 回目 0.68255142</title></circle>
+    <circle cx="980" cy="212.319" r="4.5" fill="#00694e" stroke="white" stroke-width="1.5"><title>9 回目 0.68010086</title></circle>
+    <circle cx="1010" cy="175.844" r="4.5" fill="#00694e" stroke="white" stroke-width="1.5"><title>10 回目 0.68297295</title></circle>
+    <circle cx="1040" cy="177.146" r="4.5" fill="#00694e" stroke="white" stroke-width="1.5"><title>11 回目 0.68287037</title></circle>
+    <circle cx="1070" cy="173.121" r="4.5" fill="#00694e" stroke="white" stroke-width="1.5"><title>12 回目 0.68318732</title></circle>
+    <circle cx="1100" cy="194.613" r="4.5" fill="#00694e" stroke="white" stroke-width="1.5"><title>13 回目 0.68149502</title></circle>
+    <circle cx="1130" cy="190.587" r="4.5" fill="#00694e" stroke="white" stroke-width="1.5"><title>14 回目 0.68181203</title></circle>
+    <circle cx="1160" cy="186.063" r="4.5" fill="#00694e" stroke="white" stroke-width="1.5"><title>15 回目 0.68216828</title></circle>
+    <circle cx="1190" cy="185.134" r="4.5" fill="#00694e" stroke="white" stroke-width="1.5"><title>16 回目 0.68224139</title></circle>
+    <circle cx="1220" cy="198.342" r="4.5" fill="#00694e" stroke="white" stroke-width="1.5"><title>17 回目 0.68120140</title></circle>
+  </g>
+</svg>
